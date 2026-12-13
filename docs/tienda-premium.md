@@ -6,7 +6,7 @@ Todo gira en torno a una moneda única: las **monedas de cuenta**. Se compran co
 
 Además de comprarlas, hay formas de conseguir monedas jugando: logros, rachas de conexión, eventos de temporada y algún golpe de suerte muy puntual. No son cantidades grandes, pero alcanzan para los servicios más baratos.
 
-La tienda y la gestión de premium se realizan desde el panel de control en [ucp.sarp.es](https://ucp.sarp.es). El pago se hace de forma segura a través de **PayPal**, así que no tienes que introducir tu tarjeta en ningún sitio raro. Los **descuentos activos** se publican en la portada del panel y suelen aparecer en fechas señaladas, así que merece la pena echar un vistazo antes de comprar.
+La tienda y la gestión de premium se realizan desde el panel de control en [ucp.sarp.es](https://ucp.sarp.es). El pago se hace de forma segura a través de un proveedor de pago externo, así que no tienes que introducir tu tarjeta en ningún sitio raro. Los **descuentos activos** se publican en la portada del panel y suelen aparecer en fechas señaladas, así que merece la pena echar un vistazo antes de comprar.
 
 Para ver tu nivel actual y tu saldo de monedas dentro del juego, usa `/stats`. Al cobrar tu paga también se te recuerda cuántos días de premium te quedan.
 
